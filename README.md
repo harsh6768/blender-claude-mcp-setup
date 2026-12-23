@@ -2,7 +2,7 @@
 
 Control Blender from Claude Desktop with plain-language prompts, using the official **Blender Lab** MCP plugin.
 
-The idea comes from [this reel by aashish_ai_engineer](https://www.instagram.com/reel/DehaxyWo_ge/). You build a 3D scene in Blender by prompting Claude, then use it as a camera and motion reference for an AI video in Google Flow.
+Build a 3D scene in Blender by prompting Claude, then use it as a camera and motion reference for an AI video in Google Flow.
 
 ## How it works
 
