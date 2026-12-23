@@ -20,7 +20,7 @@ Claude Desktop  ──(Blender plugin)──▶  localhost:9876  ──▶  Blen
 ## Requirements
 
 - Claude Desktop (macOS or Windows)
-- Blender **4.2 or newer** (tested on Blender 5.3, free from [blender.org](https://www.blender.org/download/))
+- Blender **5.1 or newer**, as the Blender Lab page requires (tested on Blender 5.3, free from [blender.org](https://www.blender.org/download/))
 
 ## Step 1: Install the Blender plugin in Claude Desktop
 
@@ -37,12 +37,15 @@ The plugin alone isn't enough. Until this step, Claude reports `Cannot connect t
 
 1. Open [blender.org/lab/mcp-server](https://www.blender.org/lab/mcp-server/) in a browser, with Blender open next to it.
 2. Drag the page's install link onto the Blender window, and allow Blender to add the **lab** extension repository.
-3. Drag the same link in a second time. This installs the add-on.
+3. Drag the same link in a second time. This installs the add-on. (Or use the page's **download** link and Blender's **Install from Disk**.)
+
+![Blender Lab MCP Server page with the Drag and Drop into Blender button](screenshots/02-blender-lab-addon-page.png)
+
 4. In Blender, open **Edit → Preferences → Add-ons**, find **MCP** (Blender Lab, v1.0.3), and tick it on.
 5. Click **Start MCP Server**. The panel then shows **Server is running** on `localhost`, port `9876`.
 6. Leave **Auto Start** ticked, so the server starts every time Blender opens.
 
-![Blender MCP add-on running](screenshots/02-blender-mcp-addon-running.png)
+![Blender MCP add-on running](screenshots/03-blender-mcp-addon-running.png)
 
 Source: [Using the Blender connector in Claude](https://claude.com/resources/tutorials/using-the-blender-connector-in-claude)
 
@@ -61,7 +64,7 @@ Claude built this demo scene in the `Demo_Scene` collection. The default cube wa
 
 Press **Spacebar** in Blender to play it.
 
-![Demo scene camera view](screenshots/03-demo-scene-camera-view.png)
+![Demo scene camera view](screenshots/04-demo-scene-camera-view.png)
 
 ## Next: Turn the scene into an AI video with Google Flow
 
